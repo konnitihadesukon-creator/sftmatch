@@ -4,6 +4,37 @@ from collections import defaultdict
 
 router = APIRouter()
 
+SAMPLE_REQUEST = {
+    "users": ["u1", "u2", "u3"],
+    "preferences": {
+        "u1": {"2025-09-20": "available", "2025-09-21": "unknown"},
+        "u2": {"2025-09-20": "available", "2025-09-21": "available"},
+        "u3": {"2025-09-20": "unknown", "2025-09-21": "available"}
+    },
+    "slots": [
+        {"slot_id": "s1", "site_id": "A", "date": "2025-09-20", "required": 2},
+        {"slot_id": "s2", "site_id": "B", "date": "2025-09-21", "required": 2}
+    ],
+    "fixed_assignments": [
+        {"slot_id": "s1", "user_id": "u1", "admin_pinned": True}
+    ],
+    "priority_wishes": [
+        {"slot_id": "s2", "user_id": "u2", "priority_tag": "優先"}
+    ]
+}
+
+@router.get('/auto-assign')
+def auto_assign_get_info():
+    return {
+        "usage": "POST this endpoint with AutoAssignRequest JSON to compute assignments.",
+        "sample_endpoint": "/v1/auto-assign/sample",
+        "docs": "/docs"
+    }
+
+@router.get('/auto-assign/sample')
+def auto_assign_sample():
+    return SAMPLE_REQUEST
+
 @router.post('/auto-assign', response_model=AutoAssignResponse)
 def auto_assign(req: AutoAssignRequest):
     # 1) 固定割当は最優先で確定
@@ -62,7 +93,7 @@ def auto_assign(req: AutoAssignRequest):
         if len(assigned[slot.slot_id]) < slot.required:
             unfilled.append(slot.slot_id)
 
-    notes = 'fairness-first heuristic: fill by lowest load, then preference.'
+    notes = 'fairness-first heuristic: admin priority fixed first, then fill by lowest load, then preference.'
     return AutoAssignResponse(assignments=res_assign, unfilled_slots=unfilled, notes=notes)
 
 

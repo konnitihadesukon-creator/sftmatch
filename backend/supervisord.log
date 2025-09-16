@@ -1,0 +1,10 @@
+2025-09-16 00:40:30,009 INFO RPC interface 'supervisor' initialized
+2025-09-16 00:40:30,009 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2025-09-16 00:40:30,011 INFO daemonizing the supervisord process
+2025-09-16 00:40:30,012 INFO supervisord started with pid 2173
+2025-09-16 00:40:31,015 INFO spawned: 'shiftmatch_api' with pid 2176
+2025-09-16 00:40:32,864 INFO success: shiftmatch_api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-09-16 00:50:49,768 INFO waiting for shiftmatch_api to stop
+2025-09-16 00:50:49,966 WARN stopped: shiftmatch_api (terminated by SIGTERM)
+2025-09-16 00:50:49,971 INFO spawned: 'shiftmatch_api' with pid 3430
+2025-09-16 00:50:51,761 INFO success: shiftmatch_api entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)

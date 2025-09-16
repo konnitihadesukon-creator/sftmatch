@@ -1,0 +1,13 @@
+INFO:     127.0.0.1:51874 - "POST /v1/auto-assign HTTP/1.1" 200 OK
+INFO:     10.12.205.150:39582 - "GET / HTTP/1.1" 404 Not Found
+INFO:     10.12.205.150:39582 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     10.12.205.150:52946 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.12.205.150:33356 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.12.205.150:33356 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     10.12.205.150:40398 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.12.205.150:40120 - "GET /v1/auto-assign HTTP/1.1" 405 Method Not Allowed
+INFO:     10.12.205.150:45190 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.12.205.150:45190 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.12.205.150:45190 - "GET /v1/auto-assign HTTP/1.1" 200 OK
+INFO:     10.12.205.150:45190 - "GET /v1/auto-assign/sample HTTP/1.1" 200 OK
+INFO:     10.12.205.150:36748 - "POST /v1/auto-assign HTTP/1.1" 200 OK
