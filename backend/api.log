@@ -11,3 +11,12 @@ INFO:     10.12.205.150:45190 - "GET /docs HTTP/1.1" 200 OK
 INFO:     10.12.205.150:45190 - "GET /v1/auto-assign HTTP/1.1" 200 OK
 INFO:     10.12.205.150:45190 - "GET /v1/auto-assign/sample HTTP/1.1" 200 OK
 INFO:     10.12.205.150:36748 - "POST /v1/auto-assign HTTP/1.1" 200 OK
+INFO:     10.12.205.150:57770 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.12.205.150:57770 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.12.205.150:57770 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     10.12.205.150:41996 - "GET /v1/auto-assign HTTP/1.1" 200 OK
+INFO:     10.12.205.150:57024 - "GET / HTTP/1.1" 200 OK
+INFO:     10.12.205.150:32784 - "PUT /v1/preferences/u1/2025-09-20?status=available HTTP/1.1" 200 OK
+INFO:     10.12.205.150:32784 - "GET /v1/preferences/u1/2025-09 HTTP/1.1" 200 OK
+INFO:     10.12.205.150:33384 - "POST /v1/reports HTTP/1.1" 200 OK
+INFO:     10.12.205.150:33384 - "GET /v1/reports/summary/u1/2025-09 HTTP/1.1" 200 OK

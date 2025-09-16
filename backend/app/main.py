@@ -17,3 +17,15 @@ async def health():
     return {"status": "ok"}
 
 app.include_router(api_router)
+
+@app.get("/")
+async def index():
+    return {
+        "name": "ShiftMatch API",
+        "version": "0.1.0",
+        "health": "/health",
+        "docs": "/docs",
+        "endpoints": [
+            "/v1/auto-assign (GET info, GET sample, POST compute)"
+        ],
+    }
